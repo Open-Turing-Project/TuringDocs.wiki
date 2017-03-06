@@ -13,17 +13,18 @@ The parameter _button_ is set depending on the current mode. In "_single-button 
 
 ##Example
 A program that displays the status of the mouse at the top left corner of the screen.
-
-        var x, y, button : int
-        loop
-            Mouse.Where (x, y, button)
-            Text.Locate (1, 1)
-            if button = 0 then
-                put x : 4, "  ", y : 4, "  button up"
-            else
-                put x : 4, "  ", y : 4, "  button down"
-            end if
-        end loop
+```turing
+var x, y, button : int
+loop
+    Mouse.Where (x, y, button)
+    Text.Locate (1, 1)
+    if button = 0 then
+        put x : 4, "  ", y : 4, "  button up"
+    else
+        put x : 4, "  ", y : 4, "  button down"
+    end if
+end loop
+```
 ##Status
 Exported qualified.
 
